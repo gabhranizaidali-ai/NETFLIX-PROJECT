@@ -10,7 +10,7 @@ The main purpose of this project is to improve my HTML and CSS skills and practi
 
 ## 🚀 Live Demo
 
-🔗 **Live Website:** https://netflixproject100.vercel.app/
+🔗 **Live Website:** https://netflix-project-five-puce.vercel.app/
 
 ## 🛠️ Technologies Used
 
