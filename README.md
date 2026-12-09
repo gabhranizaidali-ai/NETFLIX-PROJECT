@@ -12,11 +12,15 @@ The main purpose of this project is to improve my HTML and CSS skills and practi
 
 🔗 **Live Website:** https://netflix-project01.vercel.app
 
+## 🎥 Project Video
+
+▶️ **Watch Project Explanation:** (https://drive.google.com/file/d/1FAwUY9sl85PJRTMlI3501OYQY-59tvqJ/view?usp=sharing)
+
 ## 🛠️ Technologies Used
 
 - **HTML5** – For creating the structure of the website.
 - **CSS3** – For styling, layouts, colors, spacing, and hover effects.
-- **Flexbox** – For arranging elements and creating responsive layouts.
+- **Flexbox** – For arranging elements and creating layouts.
 - **Vercel** – For hosting and deploying the website.
 
 ## ✨ Features
@@ -43,18 +47,18 @@ Netflix-Project/
 ├── index.html
 ├── style.css
 │
-└── asset/
-    ├── netflix logo.svg
-    ├── movie_poster_1.webp
-    ├── movie_poster_2.webp
-    ├── movie_poster_3.webp
-    ├── movie_poster_4.webp
-    ├── movie_poster_5.webp
-    ├── computer_logo.png
-    ├── download.png
-    ├── telescope.png
-    ├── emoji.png
-    └── Colorful Tilted Streaming Poster Wall.png
+├── asset/
+│   ├── netflix logo.svg
+│   ├── movie_poster_1.webp
+│   ├── movie_poster_2.webp
+│   ├── movie_poster_3.webp
+│   ├── movie_poster_4.webp
+│   ├── movie_poster_5.webp
+│   ├── computer_logo.png
+│   ├── download.png
+│   ├── telescope.png
+│   ├── emoji.png
+│   └── Colorful Tilted Streaming Poster Wall.png
 │
 └── README.md
 ```
